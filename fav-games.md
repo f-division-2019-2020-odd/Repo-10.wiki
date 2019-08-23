@@ -1,0 +1,8 @@
+fav games
+
+ * PUBG MOBILE 
+ * GTA 5
+ * PUBG PC
+ * VICE CITY
+ * SANANDREAS
+ * NEED FOR SPEED
