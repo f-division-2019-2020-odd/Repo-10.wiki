@@ -8,15 +8,16 @@ Higher throughput and reduced downtime for maximum efficiency
 
 ## Jaw crushers
 ![](https://www.metso.com/siteassets/product-pages/crushers/jaw-crushers/metso-nordberg-c-series-jaw-crushers.jpg?preset=showroom-large-thumb_webp)
+
 Jaw crushers are mainly used as primary crushers. Their main purpose is to reduce rocks to smaller sizes for the next crushing stages. Jaw crushers are a popular alternative to primary gyratory crushers, since they can process large amounts of hard material efficiently. Due to their smaller physical size, jaw crushers are also ideal for tight spaces, such as underground mining and mobile crushing applications.
  
 ## Cone crushers
 Cone crushers are popular rock crushing machines in aggregates production, mining operations, and recycling applications. They are normally used in secondary, tertiary, and quaternary crushing stages. Sometimes, however, the grain size of the processed material is small enough by nature and the traditional primary crushing stage is not needed. In these cases, also cone crushers can carry out the first stage of the crushing process.
-Benefits
+
 ![](https://www.metso.com/siteassets/product-pages/crushers/cone-crushers/cone-crushers.jpg?preset=preset_1920x640_align_center_webp)
 
 ## Impact crushers
 Impact crushers are utilized in aggregates production, mining operations, as well as in recycling applications. Depending on the type of an impact crusher, they are known for either high reduction ratios or capabilities to produce precisely shaped, cubical end products. Impact crushers can be used in all different stages of size reduction from primary crushing to the last step of the crushing process.
-Benefits
+
 ![](https://www.metso.com/siteassets/product-pages/crushers/impact-crushers/metso-impact-crushers.jpg?preset=preset_1920x640_align_center_webp)
 
