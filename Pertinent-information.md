@@ -18,4 +18,5 @@ Benefits
 ## Impact crushers
 Impact crushers are utilized in aggregates production, mining operations, as well as in recycling applications. Depending on the type of an impact crusher, they are known for either high reduction ratios or capabilities to produce precisely shaped, cubical end products. Impact crushers can be used in all different stages of size reduction from primary crushing to the last step of the crushing process.
 Benefits
+![](https://www.metso.com/siteassets/product-pages/crushers/impact-crushers/metso-impact-crushers.jpg?preset=preset_1920x640_align_center_webp)
 
