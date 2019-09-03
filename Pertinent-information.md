@@ -14,3 +14,8 @@ Jaw crushers are mainly used as primary crushers. Their main purpose is to reduc
 Cone crushers are popular rock crushing machines in aggregates production, mining operations, and recycling applications. They are normally used in secondary, tertiary, and quaternary crushing stages. Sometimes, however, the grain size of the processed material is small enough by nature and the traditional primary crushing stage is not needed. In these cases, also cone crushers can carry out the first stage of the crushing process.
 Benefits
 ![](https://www.metso.com/siteassets/product-pages/crushers/cone-crushers/cone-crushers.jpg?preset=preset_1920x640_align_center_webp)
+
+## Impact crushers
+Impact crushers are utilized in aggregates production, mining operations, as well as in recycling applications. Depending on the type of an impact crusher, they are known for either high reduction ratios or capabilities to produce precisely shaped, cubical end products. Impact crushers can be used in all different stages of size reduction from primary crushing to the last step of the crushing process.
+Benefits
+
