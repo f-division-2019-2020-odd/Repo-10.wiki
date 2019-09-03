@@ -25,16 +25,19 @@ Impact crushers are utilized in aggregates production, mining operations, as wel
 ## INFORMATION COLLECTED BY VARIOUS SOURCES
 |SL.NO|COMPONENTS USED MECHANICAL/ELECTRONICS |MECHANICAL OR WORKING PRINCIPAL IDENTIFIED|LINKS |
 |--|--|--|--|
-|1|ROLLER |ELECTRICAL ENERGY IS CONVERTED INTO MECHANICAL||
-|2|DC MOTOR|ELECTRICAL ENERGY IS CONVERTED INTO MECHANICAL||
-|3|CARD BOARD |RIGIDITY||
-|4|BLADES|FOR CRUSHING OF USED CUPS||
+|1|ROLLER |ELECTRICAL ENERGY IS CONVERTED INTO MECHANICAL|https://images.app.goo.gl/i1gGQov5522zfpn46|
+|2|DC MOTOR|ELECTRICAL ENERGY IS CONVERTED INTO MECHANICAL|https://images.app.goo.gl/yx2Wp9otRanmYx5A6|
+|3|CARD BOARD |RIGIDITY|https://images.app.goo.gl/ubLgvB7ZghrKMtDB8|
+|4|BLADES|FOR CRUSHING OF USED CUPS|https://images.app.goo.gl/sZusXtWJTvtUgFf79|
 
 
 # BIBLIOGRAPHY
 YOUTUBE:
 * https://youtu.be/wPyZ1g2M9qI
 * https://youtu.be/V0hF1kdhyTc
+* https://youtu.be/VFIPXgrk7u0
+* https://youtu.be/ty0phvRN4MY
+
 
 GOOGLE: https://www.metso.com/products/crushers/
 
