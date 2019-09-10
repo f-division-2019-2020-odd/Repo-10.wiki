@@ -36,7 +36,7 @@
 |--|--|--|--|--|--|
 |SAFETY 	|***	|1	|1  |1|3|
 |CRUSH BOTH VARIETY OF CUPS IN LESS TIME|	0|***|1|1	|2|
-|PORTABLE|0 |0|***|1|0|
+|PORTABLE|0 |0|***|1|1|
 |WILL WORK CONTINUOUSLY |0| 0| 0|***|0| 
 
 
