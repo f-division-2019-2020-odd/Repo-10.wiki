@@ -23,6 +23,10 @@ DESIGN A CUP CRUSHING MACHINE THAT AIMS TO BE EASILY OPERABLE AND SAFE TO USE. I
 # FUNCTION TREE
 ![](https://github.com/f-division-2019-2020-odd/Repo-10/blob/master/123456%20-%20Paint%209_15_2019%2012_36_23%20AM%20(2).png?raw=true)
 
+# GLASS BOX
+![](https://github.com/f-division-2019-2020-odd/Repo-10/blob/master/123456%20-%20Paint%209_15_2019%2012_33_43%20AM%20(2).png?raw=true)
+
+
 
 
 
