@@ -24,7 +24,7 @@ DESIGN A CUP CRUSHING MACHINE THAT AIMS TO BE EASILY OPERABLE AND SAFE TO USE. I
 ![](https://github.com/f-division-2019-2020-odd/Repo-10/blob/master/123456%20-%20Paint%209_15_2019%2010_04_02%20AM%20(2).png?raw=true)
 
 # GLASS BOX
-![](https://github.com/f-division-2019-2020-odd/Repo-10/blob/master/123456%20-%20Paint%209_15_2019%2012_33_43%20AM%20(2).png?raw=true)
+![](https://github.com/f-division-2019-2020-odd/Repo-10/blob/master/89874%20-%20Paint%209_15_2019%2011_29_03%20AM%20(2).png?raw=true)
 
 ## MORPHOLOGICAL CHART
 |Function|	Mean1	|Mean2	|Mean3	|Mean4|
