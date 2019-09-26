@@ -23,7 +23,7 @@ The best design selected is
 
 |design/idea no.|objective|score given|justification|
 |--|--|--|--|
-|2|safety|||
+|1|safety|||
 ||ease of use|||
 ||portability|||
 ||use of standard parts|||
@@ -33,7 +33,12 @@ The best design selected is
 ||portability|||
 ||use of standard parts|||
 ||cost|||
-|2|safety|||
+|3|safety|||
+||ease of use|||
+||portability|||
+||use of standard parts|||
+||cost|||
+|4|safety|||
 ||ease of use|||
 ||portability|||
 ||use of standard parts|||
