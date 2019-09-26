@@ -16,3 +16,25 @@
 |+ SCORE|||||
 |- SCORE|||||
 |TOTAL|||||
+
+The best design selected is 
+
+## justifications of pugh chart
+
+|design/idea no.|objective|score given|justification|
+|--|--|--|--|
+|2|safety|||
+||ease of use|||
+||portability|||
+||use of standard parts|||
+||cost|||
+|2|safety|||
+||ease of use|||
+||portability|||
+||use of standard parts|||
+||cost|||
+|2|safety|||
+||ease of use|||
+||portability|||
+||use of standard parts|||
+||cost|||
