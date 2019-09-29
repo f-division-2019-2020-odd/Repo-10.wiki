@@ -9,13 +9,13 @@
 # PUGH CHART
 |OBJECTIVE|DESIGN IDEA 1|DESIGN IDEA 2|DESIGN IDEA 3|DESIGN IDEA 4|
 |--|--|--|--|--|
-|SAFETY|||||
-|CRUSH BOTH KIND OF CUPS IN LESS TIME|||||
-|PORTABLE|||||
-|WORK CONTINUOUSLY|||||
-|+ SCORE|||||
-|- SCORE|||||
-|TOTAL|||||
+|SAFETY|+|*|-|++|
+|CRUSH BOTH KIND OF CUPS IN LESS TIME|+|*|+|+|
+|PORTABLE|+|*|+|-|
+|WORK CONTINUOUSLY|-|*|-|+|
+|+ SCORE|3|*|2|5|
+|- SCORE|1|*|2|0|
+|TOTAL|16|*|-2|23|
 
 The best design selected is 
 
@@ -23,23 +23,18 @@ The best design selected is
 
 |design/idea no.|objective|score given|justification|
 |--|--|--|--|
-|1|safety|||
-||ease of use|||
-||portability|||
-||use of standard parts|||
-||cost|||
-|2|safety|||
-||ease of use|||
-||portability|||
-||use of standard parts|||
-||cost|||
-|3|safety|||
-||ease of use|||
-||portability|||
-||use of standard parts|||
-||cost|||
-|4|safety|||
-||ease of use|||
-||portability|||
-||use of standard parts|||
-||cost|||
+|1|SAFETY|||
+||CRUSH BOTH KIND OF CUPS IN LESS TIME|||
+||PORTABLE|||
+||WORK CONTINUOUSLY|||
+|2|SAFETY|||
+||CRUSH BOTH KIND OF CUPS IN LESS TIME|||
+||PORTABLE|||
+|3|SAFETY|||
+||CRUSH BOTH KIND OF CUPS IN LESS TIME|||
+||PORTABLE|||
+||WORK CONTINUOUSLY|||
+|4|SAFETY|++|As there is a closed lid nobody will be able to put their hands inside.  |
+||CRUSH BOTH KIND OF CUPS IN LESS TIME|+|It uses both rolling and cutting through blade so it can be used to crush both plastic and paper cups. |
+||PORTABLE|+|As it has wheels at its base and is light makes it easy to move.|
+||WORK CONTINUOUSLY|+|As it is powered by dc motor it can work continuously without stopping.|
