@@ -35,6 +35,7 @@ DESIGN A CUP CRUSHING MACHINE THAT AIMS TO BE EASILY OPERABLE AND SAFE TO USE. I
 |4.ALERT SIGNAL WHEN THE BIN IS FULL|![](https://ae01.alicdn.com/kf/HTB1mOFSXpGWBuNjy0Fbq6z4sXXar/Alert-siren-horn-six-type-sound-security-alarm-indicator-light-strobe-signal-warning-light-lamp-LED.jpg_q50.jpg)|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSrtADSCIrLMertleybgF8SD_Hq7N44hrHOzjISYvUW_xEirHZ)	|![](https://cdn4.iconfinder.com/data/icons/medical-blood-1/512/alarm-512.png)|![](https://images-na.ssl-images-amazon.com/images/I/61tog6rXl9L._SL1001_.jpg)	|
 
 # Idea no 1
+![](https://github.com/f-division-2019-2020-odd/Repo-10/blob/master/WhatsApp%20Image%202019-09-29%20at%2010.27.24%20PM.jpeg?raw=true)
 # Idea no 2
 ![](https://github.com/f-division-2019-2020-odd/Repo-10/blob/master/WhatsApp%20Image%202019-09-29%20at%2010.27.21%20PM(1).jpeg?raw=true)
 # Idea no 3
