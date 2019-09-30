@@ -17,7 +17,8 @@
 |- SCORE|1|*|2|0|
 |TOTAL|16|*|4|23|
 
-The best design selected is 
+The best design selected is  design Idea 04
+
 
 ## justifications of pugh chart
 
@@ -39,3 +40,4 @@ The best design selected is
 ||CRUSH BOTH KIND OF CUPS IN LESS TIME|+|It uses both rolling and cutting through blade so it can be used to crush both plastic and paper cups. |
 ||PORTABLE|+|As it has wheels at its base and is light makes it easy to move.|
 ||WORK CONTINUOUSLY|+|As it is powered by dc motor it can work continuously without stopping.|
+
