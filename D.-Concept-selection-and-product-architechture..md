@@ -23,10 +23,10 @@ The best design selected is
 
 |design/idea no.|objective|score given|justification|
 |--|--|--|--|
-|1|SAFETY|||
-||CRUSH BOTH KIND OF CUPS IN LESS TIME|||
-||PORTABLE|||
-||WORK CONTINUOUSLY|||
+|1|SAFETY|+|As it has closed vessel it is safe for user to put his hands.|
+||CRUSH BOTH KIND OF CUPS IN LESS TIME|+|Shredders are powerful compared to blades hence cuts cup in less time.|
+||PORTABLE|+|It has wheels which helps in portability or movement of machine.|
+||WORK CONTINUOUSLY|-|As the machine gets heated quickly it cannot work continuously. |
 |2|SAFETY|||
 ||CRUSH BOTH KIND OF CUPS IN LESS TIME|||
 ||PORTABLE|||
