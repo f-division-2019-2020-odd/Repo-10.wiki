@@ -42,3 +42,9 @@ The best design selected is  design Idea 04
 ||PORTABLE|+|As it has wheels at its base and is light makes it easy to move.|
 ||WORK CONTINUOUSLY|+|As it is powered by dc motor it can work continuously without stopping.|
 
+Component heirarchy 
+1.DC motor
+2.Roller 
+3.wheels
+4.Sensor
+
