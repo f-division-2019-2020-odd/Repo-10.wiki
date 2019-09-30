@@ -27,9 +27,10 @@ The best design selected is
 ||CRUSH BOTH KIND OF CUPS IN LESS TIME|+|Shredders are powerful compared to blades hence cuts cup in less time.|
 ||PORTABLE|+|It has wheels which helps in portability or movement of machine.|
 ||WORK CONTINUOUSLY|-|As the machine gets heated quickly it cannot work continuously. |
-|2|SAFETY|||
-||CRUSH BOTH KIND OF CUPS IN LESS TIME|||
-||PORTABLE|||
+|2|SAFETY|*||
+||CRUSH BOTH KIND OF CUPS IN LESS TIME|*||
+||PORTABLE|*||
+||WORK CONTINUOUSLY|*||
 |3|SAFETY|||
 ||CRUSH BOTH KIND OF CUPS IN LESS TIME|||
 ||PORTABLE|||
