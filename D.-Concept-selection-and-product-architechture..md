@@ -18,6 +18,7 @@
 |TOTAL|16|*|4|23|
 
 The best design selected is  design Idea 04
+![](https://github.com/f-division-2019-2020-odd/Repo-10/blob/master/123.jpeg?raw=true)
 
 
 ## justifications of pugh chart
