@@ -9,13 +9,13 @@
 # PUGH CHART
 |OBJECTIVE|DESIGN IDEA 1|DESIGN IDEA 2|DESIGN IDEA 3|DESIGN IDEA 4|
 |--|--|--|--|--|
-|SAFETY|+|*|-|++|
-|CRUSH BOTH KIND OF CUPS IN LESS TIME|+|*|+|+|
+|SAFETY|+|*|+|++|
+|CRUSH BOTH KIND OF CUPS IN LESS TIME|+|*|-|+|
 |PORTABLE|+|*|+|-|
 |WORK CONTINUOUSLY|-|*|-|+|
 |+ SCORE|3|*|2|5|
 |- SCORE|1|*|2|0|
-|TOTAL|16|*|-2|23|
+|TOTAL|16|*|4|23|
 
 The best design selected is 
 
@@ -31,10 +31,10 @@ The best design selected is
 ||CRUSH BOTH KIND OF CUPS IN LESS TIME|*||
 ||PORTABLE|*||
 ||WORK CONTINUOUSLY|*||
-|3|SAFETY|||
-||CRUSH BOTH KIND OF CUPS IN LESS TIME|||
-||PORTABLE|||
-||WORK CONTINUOUSLY|||
+|3|SAFETY|+|AS IT HAS LID ON THE TOP SO THERE IS HARM TO THE BODY|
+||CRUSH BOTH KIND OF CUPS IN LESS TIME|-|AS IT HAS BLADES THERE IS CHANCE OF JAM OF PLASTIC CUPS IN BLADES|
+||PORTABLE|+|DUE TO PRESENCE OF WHEEL AND LIGHT WEIGHT WE CAN MOVE FROM ONE PLACE TO ANOTHER|
+||WORK CONTINUOUSLY|-|DUE TO SLIPING OF BELT IT CANNOT WORK CONTINUOUSLY|
 |4|SAFETY|++|As there is a closed lid nobody will be able to put their hands inside.  |
 ||CRUSH BOTH KIND OF CUPS IN LESS TIME|+|It uses both rolling and cutting through blade so it can be used to crush both plastic and paper cups. |
 ||PORTABLE|+|As it has wheels at its base and is light makes it easy to move.|
