@@ -56,6 +56,15 @@ The best design selected is  design Idea 04
 ## SYSTEM INTERACTION DETAIL TABLE 
 Interaction details
 Material interactions:solids there is a change in a state from one subsystem to other.
-energy 
+
+Energy interactions : Electric energy,in the process of crushing of cups electrical energy is converted to mechanical energy.
+
+Data interactions : Signals ( displaying the number of cups crushed, alerting the user etc) that must be processed from one subsystem to next subsystem. 
+
+Spacial interaction: Geometrical dimensions proper working and tolerance to different conditions .
+
+USER INPUT 
+|INTERACTION|  
+  
 
 
