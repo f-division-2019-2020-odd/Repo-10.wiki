@@ -51,4 +51,9 @@ The best design selected is  design Idea 04
 ## SUBSYSTEM LIST
 ![](https://github.com/f-division-2019-2020-odd/Repo-10/blob/master/Screenshot%20(11).png?raw=true)
 
+## SYSTEM INTERACTION DETAIL TABLE 
+Interaction details
+Material interactions:solids there is a change in a state from one subsystem to other.
+energy 
+
 
