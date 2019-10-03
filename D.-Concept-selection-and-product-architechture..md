@@ -64,7 +64,21 @@ Data interactions : Signals ( displaying the number of cups crushed, alerting th
 Spacial interaction: Geometrical dimensions proper working and tolerance to different conditions .
 
 USER INPUT 
-|INTERACTION|  
+|INTERACTION|PUT A CUP|SENSE A CUP|
+|--|--|--|
+|Energy interaction|NO|YES|
+|Data interaction|NO|YES|
+|Material interactions|YES|YES|
+|Spatial interactions|YES|YES|
+To put a cup in the machine so that it could sense and start the operation material interaction is required.To sense a cup and transmit the data , data interaction takes place . Energy interactions are required only to run the sensor.Spatial interactions are necessary.
+
+Crushing process 
+|INTERACTION||SENSE A CUP|
+|--|--|--|
+|Energy interaction|NO|YES|
+|Data interaction|NO|YES|
+|Material interactions|YES|YES|
+|Spatial interactions|YES|YES|
   
 
 
