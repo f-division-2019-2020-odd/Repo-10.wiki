@@ -93,6 +93,8 @@ Spatial interactions takes place in both Crushing and indicating process.
 |Spatial interactions|NO|NO|
  
 To display the statistics and alerting the user energy interaction is very much necessary. To display the statistics the data interactions is necessary. The material interactions are obviously necessary for both displaying the statistics and altering the user. Spatial interactions are necessary for both displaying the statistics and altering the user. 
+
+##COMPONENT HIERARCHY
 |COMPONENTS|PRICE|
 |--|--|
 |DC MOTOR|RS175 |
@@ -101,7 +103,7 @@ To display the statistics and alerting the user energy interaction is very much 
 |MESH|RS228|
 |BUZZER|RS30|
 |IR SENSOR|RS360(2 PIECES)|
-|ROLLER|600|
+|ROLLER|Rs600|
 |LED DISPLAY|RS292|
 |WHEELS|RS349|
 
