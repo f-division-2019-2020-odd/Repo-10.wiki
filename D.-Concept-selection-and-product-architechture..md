@@ -100,7 +100,7 @@ To display the statistics and alerting the user energy interaction is very much 
 |--|--|
 |DC MOTOR|RS175 |
 |BLADES|RS18(1 PIECE)|
-|ACRYLIC SHEET|RS149(3mm)|
+|ACRYLIC SHEET|RS250|
 |MESH|RS228|
 |BUZZER|RS30|
 |IR SENSOR|RS360(2 PIECES)|
