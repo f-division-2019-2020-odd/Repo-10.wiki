@@ -107,4 +107,5 @@ To display the statistics and alerting the user energy interaction is very much 
 |ROLLER|Rs600|
 |LED DISPLAY|RS292|
 |WHEELS|RS349|
+|TOTAL|RS3000|
 
