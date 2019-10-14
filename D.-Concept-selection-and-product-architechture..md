@@ -63,36 +63,35 @@ Data interactions : Signals ( displaying the number of cups crushed, alerting th
 
 Spacial interaction: Geometrical dimensions proper working and tolerance to different conditions .
 
-## Sensing and Beginning the process
-|INTERACTION|PUT A CUP|SENSE A CUP|
-|--|--|--|
-|Energy interaction|NO|YES|
-|Data interaction|NO|YES|
-|Material interactions|YES|YES|
-|Spatial interactions|YES|YES|
-
-To put a cup in the machine so that it could sense and start the operation material interaction is required.To sense a cup and transmit the data , data interaction takes place . Energy interactions are required only to run the sensor.Spatial interactions are necessary.
-
-## Crushing process 
-|INTERACTION|Start crushing |Indicate the completion of process|
-|--|--|--|
-|Energy interaction|YES|YES|
-|Data interaction|NO|YES|
-|Material interactions|YES|NO|
-|Spatial interactions|YES|YES|
-
-To Start crushing the energy is needed so energy interaction are necessary and to run a display energy is needed.Data interactions are necessary for transmitting the information.Material interactions are obviously there for Crushing .
-Spatial interactions takes place in both Crushing and indicating process.
-
-## User interaction 
-|INTERACTION|Display statistics |Alerting the user after the bin is full|
+## INTERACTION WITH SUBSYSTEM 1
+|INTERACTION|SUBSYSTEM 2|SUBSYSTEM 3|
 |--|--|--|
 |Energy interaction|YES|YES|
 |Data interaction|YES|YES|
-|Material interactions|NO|YES|
+|Material interactions|YES|NO|
 |Spatial interactions|NO|NO|
+
+THERE IS ENERGY INTERACTION BETWEEN SUBSYSTEM 1 AND 2,3 AS THERE IS IR SENSOR WHICH INTERACTS WITH THE SUBSYSTEM AND INITIALIZES THE CRUSHING PROCESS. THERE IS A DATA INTERACTION BETWEEN SUBSYSTEM 1 AND 2,3 BECAUSE THERE IS TRASMITION OF DATA BETWEEN SUBSYSTEM 1 AND 2,3 .THERE IS A MATERIAL INTERACTIONS BETWEEN SUBSYSTEM 1 AND 2,3 AS THE CUPS WHICH IS MATERIAL PASSES THROUGH ALL SUBSYSTEM JUST IN DIFFERENT FORMS. THERE IS NO  SPATIAL INTERACTIONS BETWEEN   
+
+## INTERACTION WITH SUBSYSTEM 2 
+|INTERACTION|SUBSYSTEM 1 |SUBSYSTEM 3|
+|--|--|--|
+|Energy interaction|YES|NO|
+|Data interaction|YES|NO|
+|Material interactions|YES|YES|
+|Spatial interactions|NO|YES|
+
+THERE IS ENERGY INTERACTION  BETWEEN SUBSYSTEM 2 AND 1 BECAUSE THERE IS ENERGY FLOW WHICH INITIALIZES THE PROCESS. THERE IS A DATA INTERACTION BETWEEN SUBSYSTEM 2 AND 1,3 AS THERE IS A IR SENSOR WHICH TRANSMITS DATA . THERE IS MATERIAL INTERACTIONS BETWEEN SUBSYSTEM 2 AND 1,3 AS THE CUPS MOVES FROM 1,2 AND 3 SUBSYSTEM . THERE IS SPATIAL INTERACTION BETWEEN SUBSYSTEM 2 AND SUBSYSTEM 3.   
+
+## INTERACTION WITH SUBSYSTEM 3
+|INTERACTION|SUBSYSTEM 1|SUBSYSTEM 2|
+|--|--|--|
+|Energy interaction|YES|NO|
+|Data interaction|YES|NO|
+|Material interactions|NO|YES|
+|Spatial interactions|NO|YES|
  
-To display the statistics and alerting the user energy interaction is very much necessary. To display the statistics the data interactions is necessary. The material interactions are obviously necessary for both displaying the statistics and altering the user. Spatial interactions are necessary for both displaying the statistics and altering the user. 
+THERE IS A ENERGY INTERACTION BETWEEN SUBSYSTEM 3 AND 1 AS THERE IS ENERGY IS REQUIRED TO 
 
 ##COMPONENT HIERARCHY
 
