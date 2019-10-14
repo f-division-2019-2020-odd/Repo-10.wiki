@@ -42,12 +42,6 @@ The best design selected is  design Idea 04
 ||PORTABLE|+|As it has wheels at its base and is light makes it easy to move.|
 ||WORK CONTINUOUSLY|+|As it is powered by dc motor it can work continuously without stopping.|
 
-## Component heirarchy 
-1. DC motor
-1. Roller 
-1. wheels
-1. Sensor
-
 ## SUBSYSTEM LIST
 ![](https://github.com/f-division-2019-2020-odd/Repo-10/blob/master/Screenshot%20(14).png?raw=true)
 ![](https://github.com/f-division-2019-2020-odd/Repo-10/blob/master/Screenshot%20(11).png?raw=true)
@@ -91,7 +85,7 @@ THERE IS ENERGY INTERACTION  BETWEEN SUBSYSTEM 2 AND 1 BECAUSE THERE IS ENERGY F
 |Material interactions|NO|YES|
 |Spatial interactions|NO|YES|
  
-THERE IS A ENERGY INTERACTION BETWEEN SUBSYSTEM 3 AND 1 AS THERE IS ENERGY IS REQUIRED TO 
+THERE IS A ENERGY INTERACTION BETWEEN SUBSYSTEM 3 AND 1 AS THERE IS ENERGY IS REQUIRED TO ACTUATE THE MOTOR WHICH RUNS THE ROLLER .THERE IS A DATA INTERACTION BETWEEN SUBSYSTEM 3 AND 1,2 AS THERE IS A IR SENSOR WHICH TRANSMITS DATA . THERE IS MATERIAL INTERACTIONS BETWEEN SUBSYSTEM 3 AND 1,2 AS THE CUPS MOVES FROM 1,2 AND 3 SUBSYSTEM . THERE IS SPATIAL INTERACTION BETWEEN SUBSYSTEM 3 AND SUBSYSTEM 1.   
 
 ##COMPONENT HIERARCHY
 
