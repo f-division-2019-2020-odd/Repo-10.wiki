@@ -105,6 +105,10 @@ THERE IS A ENERGY INTERACTION BETWEEN SUBSYSTEM 3 AND 1 AS THERE IS ENERGY IS RE
 
 # Subsystem 2
 
+## Flow chart
+![](https://github.com/f-division-2019-2020-odd/Repo-10/blob/master/123.png?raw=true)
+
 ## Bill of materials 
 ![](https://github.com/f-division-2019-2020-odd/Repo-10/blob/master/Screenshot%20(26).png?raw=true)
+
 
