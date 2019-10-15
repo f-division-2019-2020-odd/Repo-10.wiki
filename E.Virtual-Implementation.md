@@ -3,7 +3,7 @@
 
 # subsystem 1
 ## Flow chart
-![](https://github.com/f-division-2019-2020-odd/Repo-10/blob/master/Flowchart.png?raw=true)
+![](https://github.com/f-division-2019-2020-odd/Repo-10/blob/master/flow%203.png?raw=true)
 
 ## Circuit diagram
 ![](https://github.com/f-division-2019-2020-odd/Repo-10/blob/master/Screenshot%20(13).png?raw=true)
