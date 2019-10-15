@@ -15,6 +15,9 @@
 ![](https://github.com/f-division-2019-2020-odd/Repo-10/blob/master/circuit.PNG?raw=true)
 
 ## Flow chart
+![](https://github.com/f-division-2019-2020-odd/Repo-10/blob/master/FLOWCHART.png?raw=true)
+
+##Bill of materials
 ![](https://github.com/f-division-2019-2020-odd/Repo-10/blob/master/bill%20of%20materials.PNG?raw=true)
 
 
