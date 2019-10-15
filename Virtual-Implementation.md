@@ -5,6 +5,10 @@
 ## Circuit diagram
 ![](https://github.com/f-division-2019-2020-odd/Repo-10/blob/master/Screenshot%20(13).png?raw=true)
 
+## Bill of materials
+![](https://github.com/f-division-2019-2020-odd/Repo-10/blob/master/Bill%20of%20matirials.png?raw=true)
+
+
 
 
 
