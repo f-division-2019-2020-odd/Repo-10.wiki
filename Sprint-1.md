@@ -3,8 +3,7 @@
 
 
 ## 2. Fabrication plan:
- First rollers are used to partially crush the cup followed by blades which crushes the cups completely.For blades 500 rpm motor is used.
-
+ Rollers rotate in opposite direction that is one in clockwise and other in anti-clockwise followed by the blades which is connected to 500 rpm motor.   
 
 ## 3. Interaction aspect details: 
 Data interaction: User given data is sent and received Between IR sensor and microcontroller.
