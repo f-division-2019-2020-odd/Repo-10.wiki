@@ -33,6 +33,9 @@
 ## Bill of materials
 ![](https://github.com/f-division-2019-2020-odd/Repo-10/blob/master/bill%20of%20materials.PNG?raw=true)
 
+# 3-D MODELING OF THE MACHINE 
+![](https://github.com/f-division-2019-2020-odd/Repo-10/blob/nishithmehta-patch-1/6.png?raw=true)
+![](https://github.com/f-division-2019-2020-odd/Repo-10/blob/nishithmehta-patch-1/7.png?raw=true)
 
 
 
