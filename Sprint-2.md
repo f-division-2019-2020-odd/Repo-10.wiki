@@ -7,6 +7,7 @@ IR sensor senses the cup and the machine starts the process by rotating the roll
 
 
 ## 4. Program:
+![](https://github.com/f-division-2019-2020-odd/Repo-10/blob/master/Screenshot%20(41).png?raw=true)
 
 
 ## 5. Built subsystem image: 
