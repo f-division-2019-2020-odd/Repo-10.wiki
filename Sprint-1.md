@@ -14,3 +14,42 @@ Energy interaction: Power is supplied to IR sensor through microcontroller and D
  
 
 ## 5. Program:
+int IRsensor1=15;
+int IRsensor2=16;
+
+
+void setup() {
+ pinMode(2,OUTPUT);
+ pinMode(3,OUTPUT);
+ pinMode(6,OUTPUT);
+ pinMode(7,OUTPUT);
+ pinMode(15,OUTPUT);
+ pinMode(16,OUTPUT);
+ pinMode(9,OUTPUT);
+
+pinMode(IRsensor1,INPUT);
+pinMode(IRsensor2,INPUT);
+ Serial.begin(9600);
+
+}
+
+
+void loop()
+{
+  
+ 
+if(digitalRead(IRsensor1)==0)
+
+  {
+     digitalWrite(2,HIGH);
+     digitalWrite(3,LOW);
+     digitalWrite(7,HIGH);
+     digitalWrite(6,LOW);
+     delay(60000);
+     digitalWrite(2,LOW);
+     digitalWrite(3,LOW);
+     digitalWrite(6,HIGH);
+     digitalWrite(7,HIGH);
+     
+}
+}
