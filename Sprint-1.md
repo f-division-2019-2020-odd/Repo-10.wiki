@@ -1,5 +1,4 @@
-## 1. Subsystem name : 
- Crushing process.
+## 1. Subsystem name : Crushing of cups.
 
 
 ## 2. Fabrication plan:
