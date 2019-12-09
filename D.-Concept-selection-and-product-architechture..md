@@ -43,7 +43,7 @@ The best design selected is  design Idea 04
 ||WORK CONTINUOUSLY|+|As it is powered by dc motor it can work continuously without stopping.|
 
 ## SUBSYSTEM LIST
-![](https://github.com/f-division-2019-2020-odd/Repo-10/blob/master/Screenshot%20(14).png?raw=true)
+![](https://github.com/f-division-2019-2020-odd/Repo-10/blob/master/1.png?raw=true)
 ![](https://github.com/f-division-2019-2020-odd/Repo-10/blob/master/Screenshot%20(32).png?raw=true)
 
 
