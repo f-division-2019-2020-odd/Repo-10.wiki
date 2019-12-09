@@ -2,7 +2,7 @@
 |OBJECTIVE|WEIGHTAGE|
 |--|--|
 |SAFETY|9|
-|CRUSH BOTH KIND OF CUPS IN LESS TIME|6|
+|CRUSH PAPER CUPS IN LESS TIME|6|
 |PORTABLE|5|
 |WORK CONTINUOUSLY|4|
 
@@ -10,7 +10,7 @@
 |OBJECTIVE|DESIGN IDEA 1|DESIGN IDEA 2|DESIGN IDEA 3|DESIGN IDEA 4|
 |--|--|--|--|--|
 |SAFETY|+|*|+|++|
-|CRUSH BOTH KIND OF CUPS IN LESS TIME|+|*|-|+|
+|CRUSH PAPER CUPS IN LESS TIME|+|*|-|+|
 |PORTABLE|+|*|+|-|
 |WORK CONTINUOUSLY|-|*|-|+|
 |+ SCORE|3|*|2|5|
@@ -26,7 +26,7 @@ The best design selected is  design Idea 04
 |design/idea no.|objective|score given|justification|
 |--|--|--|--|
 |1|SAFETY|+|As it has closed vessel it is safe for user to put his hands.|
-||CRUSH BOTH KIND OF CUPS IN LESS TIME|+|Shredders are powerful compared to blades hence cuts cup in less time.|
+||CRUSH PAPER CUPS IN LESS TIME|+|Shredders are powerful compared to blades hence cuts cup in less time.|
 ||PORTABLE|+|It has wheels which helps in portability or movement of machine.|
 ||WORK CONTINUOUSLY|-|As the machine gets heated quickly it cannot work continuously. |
 |2|SAFETY|*||
@@ -98,7 +98,6 @@ THERE IS A ENERGY INTERACTION BETWEEN SUBSYSTEM 3 AND 1 AS THERE IS ENERGY IS RE
 |BUZZER|RS30|
 |IR SENSOR|RS360(2 PIECES)|
 |ROLLER|Rs600|
-|LED DISPLAY|RS292|
 |WHEELS|RS349|
 |TOTAL|RS3000|
 
