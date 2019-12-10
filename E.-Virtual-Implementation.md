@@ -42,7 +42,7 @@
 ![](https://github.com/f-division-2019-2020-odd/Repo-10/blob/master/bill2.jpeg?raw=true)
 
 ## Motor sizing
-
+![](https://github.com/f-division-2019-2020-odd/Repo-10/blob/master/motor.jpeg?raw=true)
 
 
 
