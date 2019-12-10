@@ -12,6 +12,7 @@ Energy interaction: Power is supplied to IR sensor through microcontroller and D
 
 ## 4. Built subsystem image:
 ![](https://github.com/f-division-2019-2020-odd/Repo-10/blob/master/1..jpeg?raw=true)
+![](https://github.com/f-division-2019-2020-odd/Repo-10/blob/master/2..jpeg?raw=true)
 
 
  
