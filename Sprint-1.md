@@ -11,6 +11,7 @@ Energy interaction: Power is supplied to IR sensor through microcontroller and D
 
 
 ## 4. Built subsystem image:
+
  
 
 ## 5. Program:
