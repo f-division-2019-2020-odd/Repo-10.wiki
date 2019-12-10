@@ -37,6 +37,12 @@
 ![](https://github.com/f-division-2019-2020-odd/Repo-10/blob/nishithmehta-patch-1/6.png?raw=true)
 ![](https://github.com/f-division-2019-2020-odd/Repo-10/blob/nishithmehta-patch-1/7.png?raw=true)
 
+## Bill of materials:
+![](https://github.com/f-division-2019-2020-odd/Repo-10/blob/master/bill1.jpeg?raw=true)
+
+
+
+
 ## Motor sizing
 
 
