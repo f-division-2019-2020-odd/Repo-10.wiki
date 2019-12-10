@@ -39,7 +39,6 @@ DESIGN A CUP CRUSHING MACHINE THAT AIMS TO BE EASILY OPERABLE AND SAFE TO USE. I
 # Idea no 3
 ![](https://github.com/f-division-2019-2020-odd/Repo-10/blob/master/WhatsApp%20Image%202019-09-29%20at%2010.27.20%20PM.jpeg?raw=true)
 # Idea no 4
-![](https://github.com/f-division-2019-2020-odd/Repo-10/blob/master/123.jpeg?raw=true)
 
 
 
