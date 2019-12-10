@@ -16,3 +16,4 @@ Material interactions: IR sensor senses the cup and starts the machine . The cup
 
 
 ## 5. Built subsystem image: 
+https://github.com/f-division-2019-2020-odd/Repo-10/blob/master/sensing.jpeg?raw=true
